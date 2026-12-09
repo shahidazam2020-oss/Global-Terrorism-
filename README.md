@@ -14,7 +14,7 @@
 
 # 🌍 Global Terrorism Data Visualization & Analysis
 
-### Exploring Global Terrorism Patterns Through Python, Data Analytics & Geospatial Visualization
+## Exploring Global Terrorism Patterns Through Python, Data Analytics & Geospatial Visualization
 
 <p>
   <img src="https://img.shields.io/badge/Python-3.x-blue?style=for-the-badge&logo=python&logoColor=white">
