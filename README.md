@@ -441,7 +441,7 @@ datavis_mid2025.ipynb
 **MS Computer Science Student**
 **Specialization in Artificial Intelligence**
 
-Institute of Management Sciences, Peshawar, Pakistan
+**Institute of Management Sciences, Peshawar, Pakistan**
 
 Interested in Artificial Intelligence, Machine Learning, Data Visualization, and research-oriented software development.
 
