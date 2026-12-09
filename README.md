@@ -443,7 +443,7 @@ datavis_mid2025.ipynb
 
 **Institute of Management Sciences, Peshawar, Pakistan**
 
-Interested in Artificial Intelligence, Machine Learning, Data Visualization, and research-oriented software development.
+**Interested in Artificial Intelligence, Machine Learning, Data Visualization, and research-oriented software development.**
 
 ### Connect With Me
 
