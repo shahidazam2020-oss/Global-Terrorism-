@@ -438,7 +438,7 @@ datavis_mid2025.ipynb
 
 ### Shahid Azam
 
-**MS Computer Science | Artificial Intelligence**
+**MS Computer Science Student**
 
 Institute of Management Sciences, Peshawar, Pakistan
 
