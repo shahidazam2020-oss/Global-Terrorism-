@@ -446,7 +446,9 @@ datavis_mid2025.ipynb
 **Interested in Artificial Intelligence, Machine Learning, Data Visualization, and research-oriented software development.**
 
 - 🎓 **Degree / Field:** MS in Computer Science (Specialization in Artificial Intelligence)
-- 🏆 **Achievements:**
+- 🏆 **Achievements:** Designed and executed 30+ machine learning and data visualization projects delivering actionable insights
+
+
 ---
 ### Connect With Me
 
