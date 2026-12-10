@@ -445,6 +445,7 @@ datavis_mid2025.ipynb
 
 **Interested in Artificial Intelligence, Machine Learning, Data Visualization, and research-oriented software development.**
 
+---
 ### Connect With Me
 
 - 💻 GitHub: [shahidazam2020-oss](https://github.com/shahidazam2020-oss)
