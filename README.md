@@ -455,7 +455,7 @@ datavis_mid2025.ipynb
  
 ### 🔬 Research Interests
 
-📊 Data Analysis • 🔬 Research • 🤖 Machine Learning • 🔐 Cybersecurity •
+📊 Data Analysis • 🔬 Research • 🤖 Machine Learning • 🔐 Cybersecurity • 🌐 IoT
 
 ---
 ### Connect With Me
