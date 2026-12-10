@@ -455,7 +455,7 @@ datavis_mid2025.ipynb
  
 ### 🔬 Research Interests
 
-📊 Data Analysis •
+📊 Data Analysis • 🔬 Research •
 
 ---
 ### Connect With Me
