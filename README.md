@@ -457,7 +457,7 @@ datavis_mid2025.ipynb
 
 📊 Data Analysis • 🔬 Research • 🤖 Machine Learning • 🔐 Cybersecurity • 🌐 IoT
 
-`Artificial Intelligence` 
+`Artificial Intelligence` · `Machine Learning` 
 
 ---
 ### Connect With Me
